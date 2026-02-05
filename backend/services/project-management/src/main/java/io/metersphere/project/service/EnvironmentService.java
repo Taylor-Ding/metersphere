@@ -35,7 +35,7 @@ import io.metersphere.system.service.JdbcDriverPluginService;
 import io.metersphere.system.service.PluginScriptService;
 import io.metersphere.system.service.SystemParameterService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;

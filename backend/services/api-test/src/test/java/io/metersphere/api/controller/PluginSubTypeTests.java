@@ -7,7 +7,7 @@ import io.metersphere.plugin.api.spi.AbstractMsTestElement;
 import io.metersphere.plugin.api.spi.MsTestElement;
 import io.metersphere.system.base.BaseApiPluginTestService;
 import io.metersphere.system.service.PluginLoadService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.*;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;

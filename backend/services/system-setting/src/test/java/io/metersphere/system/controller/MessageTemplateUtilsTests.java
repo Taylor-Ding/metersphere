@@ -5,7 +5,7 @@ import io.metersphere.system.domain.CustomField;
 import io.metersphere.system.domain.CustomFieldExample;
 import io.metersphere.system.mapper.CustomFieldMapper;
 import io.metersphere.system.notice.utils.MessageTemplateUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.collections.MapUtils;
 import org.junit.jupiter.api.*;

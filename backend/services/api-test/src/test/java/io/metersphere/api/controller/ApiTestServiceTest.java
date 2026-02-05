@@ -6,7 +6,7 @@ import io.metersphere.api.service.ApiTestService;
 import io.metersphere.system.base.BaseApiPluginTestService;
 import io.metersphere.system.base.BaseTest;
 import io.metersphere.system.dto.ProtocolDTO;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Test;

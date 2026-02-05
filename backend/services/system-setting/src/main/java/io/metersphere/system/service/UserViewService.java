@@ -21,7 +21,7 @@ import io.metersphere.system.mapper.ExtUserViewMapper;
 import io.metersphere.system.mapper.UserViewConditionMapper;
 import io.metersphere.system.mapper.UserViewMapper;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;

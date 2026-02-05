@@ -2,7 +2,7 @@ package io.metersphere.api.service;
 
 import io.metersphere.api.parser.jmeter.xstream.MsSaveService;
 import io.metersphere.system.base.BaseApiPluginTestService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.jorphan.collections.HashTree;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Test;

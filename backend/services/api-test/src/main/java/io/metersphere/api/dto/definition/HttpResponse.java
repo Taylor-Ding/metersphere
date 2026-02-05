@@ -2,7 +2,7 @@ package io.metersphere.api.dto.definition;
 
 import io.metersphere.api.dto.request.http.MsHeader;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 import java.io.Serial;

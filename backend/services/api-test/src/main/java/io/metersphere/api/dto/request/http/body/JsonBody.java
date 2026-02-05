@@ -1,7 +1,7 @@
 package io.metersphere.api.dto.request.http.body;
 
 import io.metersphere.api.dto.schema.JsonSchemaItem;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 /**

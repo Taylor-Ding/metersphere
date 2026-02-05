@@ -26,7 +26,7 @@ import io.metersphere.system.utils.Pager;
 import io.metersphere.validation.groups.Created;
 import io.metersphere.validation.groups.Updated;
 import io.minio.MinioClient;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.http.HttpHeaders;

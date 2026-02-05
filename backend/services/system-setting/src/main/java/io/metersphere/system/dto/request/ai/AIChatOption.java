@@ -1,6 +1,6 @@
 package io.metersphere.system.dto.request.ai;
 
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Builder;
 import lombok.Data;
 

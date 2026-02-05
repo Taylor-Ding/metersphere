@@ -2,8 +2,8 @@ package io.metersphere.api.dto.scenario;
 
 import io.metersphere.sdk.dto.api.task.ApiRunModeConfigDTO;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.NotBlank;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 @Data

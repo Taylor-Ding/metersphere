@@ -20,7 +20,7 @@ import io.metersphere.system.domain.TestResourcePool;
 import io.metersphere.system.dto.sdk.SessionUser;
 import io.metersphere.system.service.CommonProjectPoolService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.ibatis.session.ExecutorType;

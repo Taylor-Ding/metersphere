@@ -1,7 +1,7 @@
 package io.metersphere.system.config;
 
 import io.metersphere.sdk.util.Translator;
-import jakarta.validation.Validator;
+import javax.validation.Validator;
 import org.hibernate.validator.HibernateValidator;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.context.MessageSource;

@@ -44,7 +44,7 @@ import io.metersphere.system.service.CommonFileService;
 import io.metersphere.system.service.FileService;
 import io.metersphere.system.service.UserToolService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.io.FileUtils;
 import org.apache.commons.io.FilenameUtils;
 import org.apache.commons.lang3.StringUtils;

@@ -1,6 +1,6 @@
 package io.metersphere.api.dto.request.http.body;
 
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 import java.util.ArrayList;

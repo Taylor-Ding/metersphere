@@ -9,7 +9,7 @@ import io.metersphere.system.notice.constants.NoticeConstants;
 import io.metersphere.system.notice.sender.AbstractNoticeSender;
 import io.metersphere.system.notice.sender.impl.*;
 import io.metersphere.system.notice.utils.MessageTemplateUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.SerializationUtils;
 import org.apache.commons.lang3.StringUtils;

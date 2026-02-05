@@ -8,7 +8,7 @@ import io.metersphere.system.domain.ScheduleExample;
 import io.metersphere.system.mapper.ExtScheduleMapper;
 import io.metersphere.system.mapper.ScheduleMapper;
 import io.metersphere.system.schedule.ScheduleManager;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.quartz.JobKey;
 import org.quartz.TriggerKey;
 import org.springframework.stereotype.Service;

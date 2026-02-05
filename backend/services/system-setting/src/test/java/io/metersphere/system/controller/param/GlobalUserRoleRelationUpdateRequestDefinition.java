@@ -2,9 +2,9 @@ package io.metersphere.system.controller.param;
 
 import io.metersphere.validation.groups.Created;
 import io.metersphere.validation.groups.Updated;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotEmpty;
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.NotBlank;
+import javax.validation.constraints.NotEmpty;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 import java.util.List;

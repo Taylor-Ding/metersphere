@@ -18,7 +18,7 @@ import io.metersphere.system.domain.Schedule;
 import io.metersphere.system.invoker.ProjectServiceInvoker;
 import io.metersphere.system.mapper.ScheduleMapper;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;

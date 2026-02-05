@@ -31,7 +31,7 @@ import io.metersphere.system.notice.utils.MessageTemplateUtils;
 import io.metersphere.system.service.CommonNoticeSendService;
 import io.metersphere.system.service.NoticeSendService;
 import io.metersphere.system.service.SystemParameterService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.beanutils.BeanMap;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;

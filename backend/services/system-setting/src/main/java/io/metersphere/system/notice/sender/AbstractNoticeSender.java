@@ -32,7 +32,7 @@ import io.metersphere.system.notice.Receiver;
 import io.metersphere.system.notice.constants.NoticeConstants;
 import io.metersphere.system.notice.constants.NotificationConstants;
 import io.metersphere.system.notice.utils.MessageTemplateUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 

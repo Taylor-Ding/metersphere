@@ -1,7 +1,7 @@
 package io.metersphere.project.api.processor.extract;
 
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 @Data

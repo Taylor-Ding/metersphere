@@ -1,6 +1,6 @@
 package io.metersphere.system.service;
 
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 @Component

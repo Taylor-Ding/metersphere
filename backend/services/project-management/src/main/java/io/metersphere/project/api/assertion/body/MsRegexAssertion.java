@@ -1,6 +1,6 @@
 package io.metersphere.project.api.assertion.body;
 
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 import java.util.List;

@@ -3,7 +3,7 @@ package io.metersphere.system.schedule;
 import io.metersphere.sdk.exception.MSException;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.domain.Schedule;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.quartz.*;
 
 /**

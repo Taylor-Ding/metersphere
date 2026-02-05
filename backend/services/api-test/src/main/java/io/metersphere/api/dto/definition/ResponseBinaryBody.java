@@ -1,7 +1,7 @@
 package io.metersphere.api.dto.definition;
 
 import io.metersphere.api.dto.ApiFile;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 @Data

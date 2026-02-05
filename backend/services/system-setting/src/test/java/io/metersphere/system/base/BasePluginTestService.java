@@ -12,7 +12,7 @@ import io.metersphere.system.dto.request.ServiceIntegrationUpdateRequest;
 import io.metersphere.system.mapper.PluginMapper;
 import io.metersphere.system.service.PluginService;
 import io.metersphere.system.service.ServiceIntegrationService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import lombok.Getter;
 import lombok.Setter;
 import org.apache.commons.io.FileUtils;

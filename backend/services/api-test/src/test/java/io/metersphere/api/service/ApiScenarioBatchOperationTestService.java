@@ -8,7 +8,7 @@ import io.metersphere.project.domain.Project;
 import io.metersphere.project.mapper.ProjectMapper;
 import io.metersphere.sdk.util.JSON;
 import io.metersphere.system.mapper.ExtScheduleMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.MapUtils;
 import org.junit.jupiter.api.Assertions;
 import org.quartz.Scheduler;

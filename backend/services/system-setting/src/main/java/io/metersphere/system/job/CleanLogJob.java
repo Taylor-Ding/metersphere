@@ -7,7 +7,7 @@ import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.domain.SystemParameter;
 import io.metersphere.system.mapper.BaseOperationLogMapper;
 import io.metersphere.system.mapper.SystemParameterMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;

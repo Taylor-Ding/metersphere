@@ -4,7 +4,7 @@ import io.metersphere.system.domain.Plugin;
 import io.metersphere.system.dto.request.PluginUpdateRequest;
 import io.metersphere.system.mapper.PluginMapper;
 import io.metersphere.system.service.PluginService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.mock.web.MockMultipartFile;
 import org.springframework.stereotype.Service;
 

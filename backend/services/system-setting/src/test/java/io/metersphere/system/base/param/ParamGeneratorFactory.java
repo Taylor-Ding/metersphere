@@ -2,8 +2,8 @@ package io.metersphere.system.base.param;
 
 import io.metersphere.sdk.util.BeanUtils;
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.*;
+import javax.validation.Valid;
+import javax.validation.constraints.*;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.validation.annotation.Validated;
 

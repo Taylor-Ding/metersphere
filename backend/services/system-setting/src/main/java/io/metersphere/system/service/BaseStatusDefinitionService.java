@@ -3,7 +3,7 @@ package io.metersphere.system.service;
 import io.metersphere.system.domain.StatusDefinition;
 import io.metersphere.system.domain.StatusDefinitionExample;
 import io.metersphere.system.mapper.StatusDefinitionMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

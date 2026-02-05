@@ -2,9 +2,9 @@ package io.metersphere.api.dto.scenario;
 
 import io.metersphere.api.dto.ResourceAddFileParam;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
+import javax.validation.Valid;
+import javax.validation.constraints.NotBlank;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 import java.util.List;

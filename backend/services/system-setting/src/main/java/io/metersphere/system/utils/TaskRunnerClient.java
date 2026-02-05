@@ -5,7 +5,7 @@ import io.metersphere.sdk.constants.MsHttpHeaders;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.controller.handler.ResultHolder;
 import io.metersphere.system.controller.handler.result.MsHttpResultCode;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.hc.client5.http.ConnectTimeoutException;
 import org.apache.hc.core5.http.NoHttpResponseException;
 import org.springframework.http.HttpEntity;

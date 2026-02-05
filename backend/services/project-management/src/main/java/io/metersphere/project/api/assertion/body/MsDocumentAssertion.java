@@ -1,8 +1,8 @@
 package io.metersphere.project.api.assertion.body;
 
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.Size;
+import javax.validation.Valid;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 /**

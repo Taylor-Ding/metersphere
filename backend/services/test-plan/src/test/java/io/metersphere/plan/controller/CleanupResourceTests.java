@@ -1,7 +1,7 @@
 package io.metersphere.plan.controller;
 
 import io.metersphere.plan.service.CleanupPlanResourceService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;

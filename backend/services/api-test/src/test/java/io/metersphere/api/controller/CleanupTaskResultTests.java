@@ -4,7 +4,7 @@ import io.metersphere.api.service.CleanupTaskResultServiceImpl;
 import io.metersphere.sdk.constants.ProjectApplicationType;
 import io.metersphere.system.domain.ExecTask;
 import io.metersphere.system.mapper.ExecTaskMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;

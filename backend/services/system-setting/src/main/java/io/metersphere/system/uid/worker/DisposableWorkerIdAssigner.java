@@ -6,7 +6,7 @@ import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.mapper.BaseWorkerNodeMapper;
 import io.metersphere.system.uid.utils.DockerUtils;
 import io.metersphere.system.uid.utils.NetUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.RandomUtils;
 import org.springframework.stereotype.Service;
 

@@ -2,7 +2,7 @@ package io.metersphere.system.job;
 
 import com.fit2cloud.quartz.anno.QuartzScheduled;
 import io.metersphere.system.service.UserInviteService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 /**

@@ -1,6 +1,5 @@
 package io.metersphere.api.service.definition;
 
-import io.metersphere.ai.engine.utils.TextCleaner;
 import io.metersphere.api.constants.ApiDefinitionStatus;
 import io.metersphere.api.domain.*;
 import io.metersphere.api.dto.ApiCaseAIConfigDTO;
@@ -39,7 +38,7 @@ import io.metersphere.system.mapper.AiUserPromptConfigMapper;
 import io.metersphere.system.service.AiChatBaseService;
 import io.metersphere.system.uid.IDGenerator;
 import io.metersphere.system.uid.NumGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;
@@ -81,32 +80,7 @@ public class ApiTestCaseAIService {
     private ApiCommonService apiCommonService;
 
     public String generateApiTestCase(ApiTestCaseAIRequest request, AiModelSourceDTO module, String userId) {
-        ApiDefinitionBlob blob = apiDefinitionBlobMapper.selectByPrimaryKey(request.getApiDefinitionId());
-        AbstractMsTestElement msTestElement = ApiDataUtils.parseObject(new String(blob.getRequest()), AbstractMsTestElement.class);
-        if (!(msTestElement instanceof MsHTTPElement)) {
-            throw new MSException("仅支持HTTP协议的用例生成");
-        }
-        ApiDefinition apiDefinition = apiDefinitionMapper.selectByPrimaryKey(request.getApiDefinitionId());
-
-        // 模板变量
-        ApiCaseAIRenderConfig renderConfig = getApiCaseAIRenderConfig(userId);
-        renderConfig.setApiName(apiDefinition.getName());
-
-        setHTTPElementRenderConfig((MsHTTPElement) msTestElement, renderConfig);
-
-        renderConfig.setUserMessage(request.getPrompt());
-        String prompt = apiCasePromptTemplateCache.getTemplate(renderConfig).replace("\\#", "#");
-
-        AIChatOption aiChatOption = AIChatOption.builder()
-                .conversationId(request.getConversationId())
-                .module(module)
-                .prompt(prompt)
-                .build();
-
-        String content = aiChatBaseService.chatWithMemory(aiChatOption)
-                .content();
-
-        return formatAiCase(content);
+        return "AI generation is disabled.";
     }
 
 
@@ -116,35 +90,7 @@ public class ApiTestCaseAIService {
      * @return
      */
     public static String formatAiCase(String content) {
-        if (StringUtils.isBlank(content)) {
-            return content;
-        }
-        // 保证生成内容不包含额外内容
-        Pattern pattern = Pattern.compile("apiCaseStart(.*?)apiCaseEnd", Pattern.DOTALL);
-        assert content != null;
-        Matcher matcher = pattern.matcher(content);
-        boolean found = false;
-        while (matcher.find()) {
-            if (!found) {
-                content = StringUtils.EMPTY;
-            }
-            found = true;
-            content += matcher.group(0).trim();
-        }
-
-        StringBuilder result = new StringBuilder();
-        String[] lines = content.split("\\n");
-        for (int i = 0; i < lines.length; i++) {
-            String line = lines[i].trim();
-            // 处理标题格式
-            line = TextCleaner.formMdTitle(line);
-            result.append(line);
-            // 最后一行不添加换行符
-            if(i != lines.length - 1) {
-                result.append("\n");
-            }
-        }
-        return result.toString();
+        return content;
     }
 
     private ApiCaseAIRenderConfig getApiCaseAIRenderConfig(String userId) {
@@ -250,30 +196,7 @@ public class ApiTestCaseAIService {
         // 持久化原始提示词
         aiChatBaseService.saveUserConversationContent(request.getConversationId(), request.getPrompt());
 
-        String prompt = String.format("""
-                判断：用户输入是否想要生成用例？
-                
-                用户输入：%s
-                
-                只返回单个布尔值：
-                - 是 → true
-                - 否 → false
-                - 不要返回任何其他文字或解释
-                """, request.getPrompt());
-
-        AIChatOption aiChatOption = AIChatOption.builder()
-                .conversationId(request.getConversationId())
-                .module(module)
-                .prompt(prompt)
-                .build();
-
-        boolean isGenerateCase = Optional.ofNullable(aiChatBaseService.chat(aiChatOption).content())
-                .map(content -> StringUtils.containsIgnoreCase(content, "true"))
-                .orElse(false);
-
-        String assistantMessage = isGenerateCase
-                ? generateApiTestCase(request, module, userId)  // 生成测试用例
-                : aiChatBaseService.chatWithMemory(aiChatOption.withPrompt(request.getPrompt())).content();
+        String assistantMessage = "AI function is disabled.";
 
         // 持久化回答内容
         aiChatBaseService.saveAssistantConversationContent(request.getConversationId(), assistantMessage);

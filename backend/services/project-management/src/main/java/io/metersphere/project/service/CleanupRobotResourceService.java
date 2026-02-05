@@ -4,7 +4,7 @@ import io.metersphere.project.domain.ProjectRobotExample;
 import io.metersphere.project.mapper.ProjectRobotMapper;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.service.CleanupProjectResourceService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 @Component

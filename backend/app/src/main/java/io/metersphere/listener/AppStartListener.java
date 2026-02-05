@@ -12,7 +12,7 @@ import io.metersphere.system.service.BaseScheduleService;
 import io.metersphere.system.service.PluginLoadService;
 import io.metersphere.system.uid.impl.DefaultUidGenerator;
 import io.minio.MinioClient;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.stereotype.Component;

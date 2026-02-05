@@ -4,7 +4,7 @@ import io.metersphere.plugin.platform.dto.request.SyncAttachmentToPlatformReques
 import io.metersphere.plugin.platform.spi.Platform;
 import io.metersphere.project.service.ProjectApplicationService;
 import io.metersphere.sdk.util.LogUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 

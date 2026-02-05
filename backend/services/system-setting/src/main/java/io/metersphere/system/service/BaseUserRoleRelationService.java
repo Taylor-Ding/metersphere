@@ -8,7 +8,7 @@ import io.metersphere.system.dto.user.UserExcludeOptionDTO;
 import io.metersphere.system.mapper.BaseUserRoleRelationMapper;
 import io.metersphere.system.mapper.UserRoleMapper;
 import io.metersphere.system.mapper.UserRoleRelationMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;

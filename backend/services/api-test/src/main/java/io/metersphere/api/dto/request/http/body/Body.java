@@ -1,8 +1,8 @@
 package io.metersphere.api.dto.request.http.body;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.Valid;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.util.HashMap;

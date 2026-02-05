@@ -3,7 +3,7 @@ package io.metersphere.plan.service;
 import io.metersphere.plan.domain.TestPlanConfig;
 import io.metersphere.plan.domain.TestPlanConfigExample;
 import io.metersphere.plan.mapper.TestPlanConfigMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

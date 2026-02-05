@@ -26,7 +26,7 @@ import io.metersphere.system.domain.Plugin;
 import io.metersphere.system.dto.request.PluginUpdateRequest;
 import io.metersphere.system.service.PluginService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.*;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;

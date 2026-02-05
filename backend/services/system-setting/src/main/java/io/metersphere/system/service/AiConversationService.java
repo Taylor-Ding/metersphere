@@ -13,7 +13,7 @@ import io.metersphere.system.dto.request.ai.AIChatRequest;
 import io.metersphere.system.dto.request.ai.AIConversationUpdateRequest;
 import io.metersphere.system.mapper.AiConversationContentMapper;
 import io.metersphere.system.mapper.AiConversationMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Propagation;
@@ -40,13 +40,7 @@ public class AiConversationService {
         // 持久化原始提示词
         aiChatBaseService.saveUserConversationContent(request.getConversationId(), request.getPrompt());
 
-        AIChatOption aiChatOption = AIChatOption.builder()
-                .conversationId(request.getConversationId())
-                .module(aiChatBaseService.getModule(request, userId))
-                .prompt(request.getPrompt())
-                .build();
-        String assistantMessage = aiChatBaseService.chatWithMemory(aiChatOption)
-                .content();
+        String assistantMessage = "AI function is disabled.";
 
         // 持久化回答内容
         aiChatBaseService.saveAssistantConversationContent(request.getConversationId(), assistantMessage);
@@ -54,25 +48,7 @@ public class AiConversationService {
     }
 
     public AiConversation add(AIChatRequest request, String userId) {
-        String prompt = """
-                概况用户输入的主旨生成本轮对话的标题，只返回标题，不带标点符号，最好50字以内，不超过255。
-                用户输入:
-                """ + request.getPrompt();
-        AIChatOption aiChatOption = AIChatOption.builder()
-                .conversationId(request.getConversationId())
-                .module(aiChatBaseService.getModule(request, userId))
-                .prompt(prompt)
-                .build();
-
         String conversationTitle = request.getPrompt();
-        try {
-            conversationTitle = aiChatBaseService.chat(aiChatOption)
-                    .content();
-            conversationTitle = conversationTitle.replace("\"", "");
-        } catch (Exception e) {
-            LogUtils.error(e);
-        }
-
         if (conversationTitle.length() > 255) {
             conversationTitle = conversationTitle.substring(0, 255);
         }

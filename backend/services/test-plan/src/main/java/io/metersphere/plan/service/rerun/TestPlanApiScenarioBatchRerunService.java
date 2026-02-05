@@ -5,7 +5,7 @@ import io.metersphere.sdk.constants.ExecTaskType;
 import io.metersphere.system.domain.ExecTask;
 import io.metersphere.system.invoker.TaskRerunServiceInvoker;
 import io.metersphere.system.service.TaskRerunService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

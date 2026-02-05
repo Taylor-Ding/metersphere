@@ -4,7 +4,7 @@ import io.metersphere.api.constants.ApiScenarioStepRefType;
 import io.metersphere.sdk.valid.EnumValue;
 import io.metersphere.system.dto.ModuleSelectDTO;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.io.Serial;

@@ -16,7 +16,7 @@ import io.metersphere.system.notice.constants.NoticeConstants;
 import io.metersphere.system.notice.constants.NotificationConstants;
 import io.metersphere.system.service.NoticeSendService;
 import io.metersphere.system.utils.Pager;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.beanutils.BeanMap;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;

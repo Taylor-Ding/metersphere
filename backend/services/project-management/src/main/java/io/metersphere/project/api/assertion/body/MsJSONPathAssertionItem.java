@@ -3,7 +3,7 @@ package io.metersphere.project.api.assertion.body;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import io.metersphere.sdk.constants.MsAssertionCondition;
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;

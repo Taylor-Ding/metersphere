@@ -5,7 +5,7 @@ import io.metersphere.system.domain.UserRolePermissionExample;
 import io.metersphere.system.dto.sdk.request.PermissionSettingUpdateRequest;
 import io.metersphere.system.mapper.UserRolePermissionMapper;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.BooleanUtils;
 import org.springframework.stereotype.Service;
 

@@ -2,7 +2,7 @@ package io.metersphere.system.config;
 
 import io.metersphere.plugin.sdk.spi.QuotaPlugin;
 import io.metersphere.system.service.PluginLoadService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Aspect;
 import org.pf4j.PluginWrapper;

@@ -2,8 +2,8 @@ package io.metersphere.sdk.dto.api.task;
 
 import io.metersphere.sdk.constants.TaskTriggerMode;
 import io.metersphere.sdk.dto.api.result.MsRegexDTO;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.Valid;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.io.Serial;

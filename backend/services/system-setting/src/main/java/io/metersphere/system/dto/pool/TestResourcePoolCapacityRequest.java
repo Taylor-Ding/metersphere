@@ -3,7 +3,7 @@ package io.metersphere.system.dto.pool;
 import io.metersphere.system.dto.sdk.BasePageRequest;
 import io.metersphere.validation.groups.Updated;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.io.Serial;

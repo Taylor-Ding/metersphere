@@ -13,7 +13,7 @@ import io.metersphere.sdk.util.Translator;
 import io.metersphere.system.dto.request.ScheduleConfig;
 import io.metersphere.system.dto.request.schedule.BaseScheduleConfigRequest;
 import io.metersphere.system.schedule.ScheduleService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.collections4.MapUtils;
 import org.apache.commons.lang3.StringUtils;

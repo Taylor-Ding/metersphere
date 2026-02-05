@@ -11,7 +11,7 @@ import io.metersphere.system.notice.Receiver;
 import io.metersphere.system.notice.constants.NotificationConstants;
 import io.metersphere.system.notice.sender.AbstractNoticeSender;
 import io.metersphere.system.service.NotificationService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.stereotype.Component;
 

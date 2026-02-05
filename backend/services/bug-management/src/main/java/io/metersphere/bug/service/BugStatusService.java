@@ -10,7 +10,7 @@ import io.metersphere.project.service.ProjectApplicationService;
 import io.metersphere.sdk.constants.TemplateScene;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.service.BaseStatusFlowSettingService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;

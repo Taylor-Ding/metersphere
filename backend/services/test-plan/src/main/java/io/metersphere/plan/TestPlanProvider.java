@@ -2,7 +2,7 @@ package io.metersphere.plan;
 
 import io.metersphere.plan.service.TestPlanManagementService;
 import io.metersphere.provider.BaseTestPlanProvider;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

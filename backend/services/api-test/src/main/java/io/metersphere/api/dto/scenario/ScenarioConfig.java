@@ -2,7 +2,7 @@ package io.metersphere.api.dto.scenario;
 
 import io.metersphere.api.dto.assertion.MsScenarioAssertionConfig;
 import io.metersphere.api.dto.request.processors.MsProcessorConfig;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 /**

@@ -1,7 +1,7 @@
 package io.metersphere.project.dto.filemanagement;
 
 import io.metersphere.sdk.constants.ModuleConstants;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

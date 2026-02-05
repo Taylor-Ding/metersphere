@@ -2,7 +2,7 @@ package io.metersphere.api.service;
 
 import io.metersphere.sdk.util.JSON;
 import io.metersphere.system.dto.pool.TestResourceNodeDTO;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Service;

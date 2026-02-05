@@ -9,7 +9,7 @@ import io.metersphere.system.dto.UserLocalConfigAddRequest;
 import io.metersphere.system.dto.UserLocalConfigUpdateRequest;
 import io.metersphere.system.log.constants.OperationLogType;
 import io.metersphere.system.mapper.UserLocalConfigMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.*;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;

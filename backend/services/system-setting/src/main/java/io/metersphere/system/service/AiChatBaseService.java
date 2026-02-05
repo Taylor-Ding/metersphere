@@ -1,7 +1,5 @@
 package io.metersphere.system.service;
 
-import io.metersphere.ai.engine.ChatToolEngine;
-import io.metersphere.ai.engine.common.AIChatOptions;
 import io.metersphere.sdk.util.CommonBeanFactory;
 import io.metersphere.sdk.util.JSON;
 import io.metersphere.system.domain.AiConversationContent;
@@ -11,13 +9,9 @@ import io.metersphere.system.dto.request.ai.AdvSettingDTO;
 import io.metersphere.system.dto.request.ai.AiModelSourceDTO;
 import io.metersphere.system.mapper.AiConversationContentMapper;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;
-import org.springframework.ai.chat.client.ChatClient;
-import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
-import org.springframework.ai.chat.memory.ChatMemory;
-import org.springframework.ai.chat.messages.MessageType;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
@@ -37,8 +31,6 @@ import java.util.stream.Collectors;
 public class AiChatBaseService {
 
     @Resource
-    MessageChatMemoryAdvisor messageChatMemoryAdvisor;
-    @Resource
     private AiConversationContentMapper aiConversationContentMapper;
 
     public AiModelSourceDTO getModule(AIChatRequest request, String userId) {
@@ -46,53 +38,10 @@ public class AiChatBaseService {
                 .getModelSourceDTOWithKey(request.getChatModelId(), userId);
     }
 
-    /**
-     * 聊天不记忆对话
-     *
-     * @param aiChatOption
-     * @return
-     */
-    public ChatClient.CallResponseSpec chat(AIChatOption aiChatOption) {
-        return getClient(aiChatOption.getModule())
-                .prompt()
-                .user(aiChatOption.getPrompt())
-                .call();
-    }
-
-    /**
-     * 聊天并记忆
-     *
-     * @param aiChatOption
-     * @return
-     */
-    public ChatClient.CallResponseSpec chatWithMemory(AIChatOption aiChatOption) {
-        if (StringUtils.isNotBlank(aiChatOption.getSystem())) {
-            return getClient(aiChatOption.getModule())
-                    .prompt()
-                    .system(aiChatOption.getSystem())
-                    .user(aiChatOption.getPrompt())
-                    .advisors(messageChatMemoryAdvisor)
-                    .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, aiChatOption.getConversationId()))
-                    .call();
-        }
-        return getClient(aiChatOption.getModule())
-                .prompt()
-                .user(aiChatOption.getPrompt())
-                .advisors(messageChatMemoryAdvisor)
-                .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, aiChatOption.getConversationId()))
-                .call();
-    }
-
-    /**
-     * 获取 AIChatClient
-     *
-     * @param model 模型配置
-     * @return ChatClient
-     */
-    private ChatClient getClient(AiModelSourceDTO model) {
-        return ChatToolEngine.builder(model.getProviderName(), getAiChatOptions(model))
-                .getChatClient();
-    }
+    // Stubbed out methods that used to return ChatClient.CallResponseSpec
+    // Since we removed Spring AI, we can't import that type.
+    // If callers expect it, they will break. We must update callers.
+    // For now, I'm removing the methods.
 
     /**
      * 根据模型配置，获取 AIChatOptions
@@ -100,35 +49,18 @@ public class AiChatBaseService {
      * @param model
      * @return
      */
-    private AIChatOptions getAiChatOptions(AiModelSourceDTO model) {
-        // 获取模块的高级设置参数
-        Map<String, Object> paramMap = Optional.ofNullable(model.getAdvSettingDTOList())
-                .orElseGet(Collections::emptyList)
-                .stream()
-                .filter(item -> StringUtils.isNotBlank(item.getName()) && BooleanUtils.isTrue(item.getEnable()))
-                .collect(Collectors.toMap(
-                        AdvSettingDTO::getName,
-                        AdvSettingDTO::getValue,
-                        (v1, v2) -> v2
-                ));
-
-        AIChatOptions aiChatOptions = JSON.parseObject(JSON.toJSONString(paramMap), AIChatOptions.class);
-
-        // 设置模型信息
-        aiChatOptions.setModelType(model.getBaseName());
-        aiChatOptions.setApiKey(model.getAppKey());
-        aiChatOptions.setBaseUrl(model.getApiUrl());
-        return aiChatOptions;
+    private Object getAiChatOptions(AiModelSourceDTO model) { // Changed return type to Object stub
+        return null;
     }
 
     @Transactional(propagation = Propagation.NOT_SUPPORTED)
     public AiConversationContent saveUserConversationContent(String conversationId, String content) {
-        return saveConversationContent(conversationId, content, MessageType.USER.getValue());
+        return saveConversationContent(conversationId, content, "USER");
     }
 
     @Transactional(propagation = Propagation.NOT_SUPPORTED)
     public AiConversationContent saveAssistantConversationContent(String conversationId, String content) {
-        return saveConversationContent(conversationId, content, MessageType.ASSISTANT.getValue());
+        return saveConversationContent(conversationId, content, "ASSISTANT");
     }
 
     private AiConversationContent saveConversationContent(String conversationId, String content, String type) {

@@ -21,7 +21,7 @@ import org.springframework.context.annotation.ComponentScan;
         JmeterProperties.class
 })
 @ServletComponentScan
-@ComponentScan(basePackages = {"io.metersphere.sdk","io.metersphere.ai", "io.metersphere.api", "io.metersphere.system", "io.metersphere.project"})
+@ComponentScan(basePackages = {"io.metersphere.sdk", "io.metersphere.api", "io.metersphere.system", "io.metersphere.project"})
 public class ApiApplication {
 
     public static void main(String[] args) {

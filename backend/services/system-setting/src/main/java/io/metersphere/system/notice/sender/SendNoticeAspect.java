@@ -8,7 +8,7 @@ import io.metersphere.system.dto.sdk.SessionUser;
 import io.metersphere.system.notice.annotation.SendNotice;
 import io.metersphere.system.service.CommonNoticeSendService;
 import io.metersphere.system.utils.SessionUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.beanutils.BeanMap;
 import org.apache.commons.collections4.MapUtils;
 import org.apache.commons.lang3.StringUtils;
