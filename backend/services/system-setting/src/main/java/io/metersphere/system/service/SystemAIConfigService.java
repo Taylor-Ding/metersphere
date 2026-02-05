@@ -1,6 +1,5 @@
 package io.metersphere.system.service;
 
-import io.metersphere.ai.engine.common.AIModelParamType;
 import io.metersphere.sdk.exception.MSException;
 import io.metersphere.sdk.util.BeanUtils;
 import io.metersphere.sdk.util.JSON;
@@ -13,7 +12,7 @@ import io.metersphere.system.dto.sdk.OptionDTO;
 import io.metersphere.system.mapper.AiModelSourceMapper;
 import io.metersphere.system.mapper.ExtAiModelSourceMapper;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.jetbrains.annotations.NotNull;
@@ -39,6 +38,14 @@ public class SystemAIConfigService {
     private PermissionCheckService permissionCheckService;
 
     private static final String DEFAULT_OWNER = "system";
+
+    // Hardcode AIModelParamType constants since the class is deleted
+    private static class AIModelParamType {
+        public static final String MAX_TOKENS = "max_tokens";
+        public static final String TOP_P = "top_p";
+        public static final String FREQUENCY_PENALTY = "frequency_penalty";
+        public static final String TEMPERATURE = "temperature";
+    }
 
     /**
      * 编辑模型配置
@@ -264,6 +271,8 @@ public class SystemAIConfigService {
      * @param aiModelSourceDTO 模型源数据传输对象
      */
     private void validModel(@NotNull AiModelSourceDTO aiModelSourceDTO) {
+        // Stubbed validation since AI engine is removed
+        /*
         try {
             var aiChatOption = AIChatOption.builder()
                     .module(aiModelSourceDTO)
@@ -285,6 +294,7 @@ public class SystemAIConfigService {
                     String.format("%s[ Unknown response code: 0 ]", Translator.get("system_model_test_chat_error")), e
             );
         }
+        */
     }
 
     /**

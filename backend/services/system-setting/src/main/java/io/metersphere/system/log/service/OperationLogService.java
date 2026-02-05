@@ -15,7 +15,7 @@ import io.metersphere.system.log.dto.LogDTO;
 import io.metersphere.system.log.vo.OperationLogResponse;
 import io.metersphere.system.log.vo.SystemOperationLogRequest;
 import io.metersphere.system.mapper.*;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.ibatis.session.ExecutorType;

@@ -10,7 +10,7 @@ import io.metersphere.provider.BaseCaseProvider;
 import io.metersphere.sdk.util.JSON;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.notice.constants.NoticeConstants;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.ibatis.session.ExecutorType;
 import org.apache.ibatis.session.SqlSession;

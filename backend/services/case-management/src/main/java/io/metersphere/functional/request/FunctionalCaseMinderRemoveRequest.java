@@ -3,7 +3,7 @@ package io.metersphere.functional.request;
 import io.metersphere.functional.dto.MinderOptionDTO;
 import io.metersphere.functional.dto.MinderTargetDTO;
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.util.List;

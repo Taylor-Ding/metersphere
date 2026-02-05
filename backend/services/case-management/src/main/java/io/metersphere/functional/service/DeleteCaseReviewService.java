@@ -3,7 +3,7 @@ package io.metersphere.functional.service;
 import io.metersphere.functional.domain.*;
 import io.metersphere.functional.mapper.*;
 import io.metersphere.functional.provider.CaseReviewCaseProvider;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

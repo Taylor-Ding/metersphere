@@ -13,7 +13,7 @@ import io.metersphere.project.service.FileMetadataService;
 import io.metersphere.system.base.BaseTest;
 import io.metersphere.system.log.constants.OperationLogModule;
 import io.metersphere.system.utils.SessionUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 

@@ -1,7 +1,7 @@
 package io.metersphere.sdk.dto;
 
 import io.swagger.v3.oas.annotations.media.Schema;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
 

@@ -1,6 +1,6 @@
 package io.metersphere.plan.dto.request;
 
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Service;
 

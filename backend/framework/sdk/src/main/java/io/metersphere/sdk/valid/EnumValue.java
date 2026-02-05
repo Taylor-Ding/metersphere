@@ -2,10 +2,10 @@ package io.metersphere.sdk.valid;
 
 import io.metersphere.sdk.constants.ValueEnum;
 import io.metersphere.sdk.util.Translator;
-import jakarta.validation.Constraint;
-import jakarta.validation.ConstraintValidator;
-import jakarta.validation.ConstraintValidatorContext;
-import jakarta.validation.Payload;
+import javax.validation.Constraint;
+import javax.validation.ConstraintValidator;
+import javax.validation.ConstraintValidatorContext;
+import javax.validation.Payload;
 import org.apache.commons.collections.CollectionUtils;
 
 import java.lang.annotation.*;

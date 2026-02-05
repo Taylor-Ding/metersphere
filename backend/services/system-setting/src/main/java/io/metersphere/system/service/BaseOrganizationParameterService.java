@@ -3,7 +3,7 @@ package io.metersphere.system.service;
 import io.metersphere.sdk.constants.TemplateScene;
 import io.metersphere.system.domain.OrganizationParameter;
 import io.metersphere.system.mapper.OrganizationParameterMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

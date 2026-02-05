@@ -2,7 +2,7 @@ package io.metersphere.plan.service;
 
 import io.metersphere.plan.domain.TestPlanFollower;
 import io.metersphere.plan.mapper.TestPlanFollowerMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.ibatis.session.ExecutorType;
 import org.apache.ibatis.session.SqlSession;
 import org.apache.ibatis.session.SqlSessionFactory;

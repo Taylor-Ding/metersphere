@@ -6,7 +6,7 @@ import io.metersphere.system.domain.SystemParameter;
 import io.metersphere.system.domain.SystemParameterExample;
 import io.metersphere.system.file.annotation.FileLimit;
 import io.metersphere.system.mapper.SystemParameterMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.aspectj.lang.JoinPoint;
 import org.aspectj.lang.annotation.Aspect;

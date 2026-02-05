@@ -2,7 +2,7 @@ package io.metersphere.system.controller;
 
 import io.metersphere.system.base.BaseTest;
 import io.metersphere.system.job.CleanUpReportJob;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.BooleanUtils;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;

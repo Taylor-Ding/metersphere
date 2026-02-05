@@ -1,8 +1,8 @@
 package io.metersphere.project.dto;
 
 import io.metersphere.project.api.KeyValueParam;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.Size;
+import javax.validation.Valid;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 import java.util.List;

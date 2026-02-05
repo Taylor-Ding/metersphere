@@ -6,7 +6,7 @@ import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.uid.BitsAllocator;
 import io.metersphere.system.uid.utils.TimeUtils;
 import io.metersphere.system.uid.worker.WorkerIdAssigner;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.DisposableBean;
 import org.springframework.stereotype.Service;

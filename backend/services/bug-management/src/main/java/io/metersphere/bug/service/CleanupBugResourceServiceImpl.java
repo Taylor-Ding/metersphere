@@ -5,7 +5,7 @@ import io.metersphere.bug.domain.BugExample;
 import io.metersphere.bug.mapper.BugMapper;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.service.CleanupProjectResourceService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Component;

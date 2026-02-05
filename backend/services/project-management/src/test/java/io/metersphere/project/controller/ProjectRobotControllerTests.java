@@ -21,7 +21,7 @@ import io.metersphere.system.dto.sdk.request.MessageTaskRequest;
 import io.metersphere.system.log.constants.OperationLogType;
 import io.metersphere.system.notice.constants.NoticeConstants;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.ibatis.session.ExecutorType;

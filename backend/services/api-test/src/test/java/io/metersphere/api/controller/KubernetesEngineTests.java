@@ -14,7 +14,7 @@ import io.metersphere.system.mapper.TestResourcePoolMapper;
 import io.metersphere.system.service.TestResourcePoolService;
 import io.metersphere.system.uid.IDGenerator;
 import io.metersphere.system.utils.SessionUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.TestMethodOrder;

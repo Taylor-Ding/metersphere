@@ -1,6 +1,6 @@
 package io.metersphere.api.dto.request.http;
 
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.Size;
 import lombok.Data;
 
 /**

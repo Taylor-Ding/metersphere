@@ -5,8 +5,8 @@ import io.metersphere.plugin.api.spi.AbstractMsProtocolTestElement;
 import io.metersphere.project.dto.environment.auth.HTTPAuthConfig;
 import io.metersphere.sdk.constants.HttpMethodConstants;
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.Valid;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 

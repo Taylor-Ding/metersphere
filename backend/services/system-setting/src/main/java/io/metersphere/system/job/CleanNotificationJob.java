@@ -4,7 +4,7 @@ package io.metersphere.system.job;
 import com.fit2cloud.quartz.anno.QuartzScheduled;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.mapper.BaseNotificationMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 import java.time.LocalDateTime;

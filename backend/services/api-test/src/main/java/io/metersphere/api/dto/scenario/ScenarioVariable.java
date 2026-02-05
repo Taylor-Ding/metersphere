@@ -1,7 +1,7 @@
 package io.metersphere.api.dto.scenario;
 
 import io.metersphere.project.dto.environment.variables.CommonVariables;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 import java.util.ArrayList;

@@ -8,7 +8,7 @@ import io.metersphere.plugin.sdk.util.PluginUtils;
 import io.metersphere.sdk.util.BeanUtils;
 import io.metersphere.system.dto.BugNoticeDTO;
 import io.metersphere.system.dto.sdk.OptionDTO;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;

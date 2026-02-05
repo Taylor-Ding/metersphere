@@ -13,7 +13,7 @@ import io.metersphere.system.notice.constants.NotificationConstants;
 import io.metersphere.system.notice.sender.impl.InSiteNoticeSender;
 import io.metersphere.system.notice.utils.MessageTemplateUtils;
 import io.metersphere.system.service.NoticeSendService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.scheduling.annotation.Async;

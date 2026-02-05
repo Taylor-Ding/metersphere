@@ -6,7 +6,7 @@ import io.metersphere.sdk.domain.EnvironmentGroupRelation;
 import io.metersphere.sdk.mapper.EnvironmentGroupMapper;
 import io.metersphere.sdk.mapper.EnvironmentGroupRelationMapper;
 import io.metersphere.system.invoker.ProjectServiceInvoker;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;

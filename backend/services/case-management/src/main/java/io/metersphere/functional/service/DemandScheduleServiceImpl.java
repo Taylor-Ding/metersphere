@@ -10,7 +10,7 @@ import io.metersphere.system.domain.Schedule;
 import io.metersphere.system.schedule.ScheduleService;
 import io.metersphere.system.service.BaseDemandScheduleService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

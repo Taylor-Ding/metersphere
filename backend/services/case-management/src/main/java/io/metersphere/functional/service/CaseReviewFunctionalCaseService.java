@@ -33,7 +33,7 @@ import io.metersphere.system.service.BaseCustomFieldService;
 import io.metersphere.system.service.PermissionCheckService;
 import io.metersphere.system.uid.IDGenerator;
 import io.metersphere.system.utils.ServiceUtils;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.collections.MapUtils;
 import org.apache.commons.lang3.StringUtils;

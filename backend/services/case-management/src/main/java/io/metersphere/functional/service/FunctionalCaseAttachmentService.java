@@ -30,7 +30,7 @@ import io.metersphere.system.mapper.UserMapper;
 import io.metersphere.system.service.CommonFileService;
 import io.metersphere.system.service.FileService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.collections.MapUtils;
 import org.apache.commons.lang3.BooleanUtils;

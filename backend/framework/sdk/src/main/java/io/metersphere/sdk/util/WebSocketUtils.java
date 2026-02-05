@@ -1,8 +1,8 @@
 package io.metersphere.sdk.util;
 
 import io.metersphere.sdk.dto.SocketMsgDTO;
-import jakarta.websocket.RemoteEndpoint;
-import jakarta.websocket.Session;
+import javax.websocket.RemoteEndpoint;
+import javax.websocket.Session;
 import org.apache.commons.lang3.StringUtils;
 
 import java.util.Map;

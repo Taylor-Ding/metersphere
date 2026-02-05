@@ -2,7 +2,7 @@ package io.metersphere.api.service;
 
 import io.metersphere.project.constants.ProjectMenuConstants;
 import io.metersphere.system.service.CommonProjectService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Service;
 
 import java.util.Collections;

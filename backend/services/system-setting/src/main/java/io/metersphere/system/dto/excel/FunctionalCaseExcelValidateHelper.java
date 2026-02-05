@@ -1,11 +1,11 @@
 package io.metersphere.system.dto.excel;
 
 import com.alibaba.excel.annotation.ExcelProperty;
-import jakarta.annotation.PostConstruct;
-import jakarta.annotation.Resource;
-import jakarta.validation.ConstraintViolation;
-import jakarta.validation.Validator;
-import jakarta.validation.groups.Default;
+import javax.annotation.PostConstruct;
+import javax.annotation.Resource;
+import javax.validation.ConstraintViolation;
+import javax.validation.Validator;
+import javax.validation.groups.Default;
 import org.springframework.stereotype.Component;
 
 import java.lang.reflect.Field;

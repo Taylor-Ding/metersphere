@@ -1,6 +1,6 @@
 package io.metersphere.system.base.param;
 
-import jakarta.validation.constraints.Max;
+import javax.validation.constraints.Max;
 import org.apache.commons.lang3.RandomStringUtils;
 
 import java.lang.annotation.Annotation;

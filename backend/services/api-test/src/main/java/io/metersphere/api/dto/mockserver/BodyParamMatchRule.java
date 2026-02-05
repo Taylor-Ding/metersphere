@@ -3,7 +3,7 @@ package io.metersphere.api.dto.mockserver;
 import io.metersphere.api.dto.request.http.body.*;
 import io.metersphere.sdk.util.JSON;
 import io.metersphere.sdk.util.XMLUtils;
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
 

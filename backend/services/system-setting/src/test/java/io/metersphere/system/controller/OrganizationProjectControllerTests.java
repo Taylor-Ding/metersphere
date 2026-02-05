@@ -26,7 +26,7 @@ import io.metersphere.system.service.OrganizationCustomFieldService;
 import io.metersphere.system.service.OrganizationService;
 import io.metersphere.system.service.OrganizationTemplateService;
 import io.metersphere.system.utils.Pager;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.junit.jupiter.api.*;

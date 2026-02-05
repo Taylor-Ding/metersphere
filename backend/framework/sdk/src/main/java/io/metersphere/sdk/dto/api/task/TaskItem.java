@@ -1,6 +1,6 @@
 package io.metersphere.sdk.dto.api.task;
 
-import jakarta.validation.constraints.NotBlank;
+import javax.validation.constraints.NotBlank;
 import lombok.Data;
 
 import java.io.Serial;

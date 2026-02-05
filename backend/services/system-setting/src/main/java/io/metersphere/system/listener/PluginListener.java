@@ -6,7 +6,7 @@ import io.metersphere.sdk.util.JSON;
 import io.metersphere.sdk.util.LogUtils;
 import io.metersphere.system.dto.PluginNotifiedDTO;
 import io.metersphere.system.service.PluginLoadService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.kafka.clients.consumer.ConsumerRecord;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Component;

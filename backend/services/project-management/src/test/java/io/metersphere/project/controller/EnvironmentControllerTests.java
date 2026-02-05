@@ -43,7 +43,7 @@ import io.metersphere.system.dto.table.TableBatchProcessDTO;
 import io.metersphere.system.log.constants.OperationLogType;
 import io.metersphere.system.mapper.PluginScriptMapper;
 import io.metersphere.system.service.PluginService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Value;

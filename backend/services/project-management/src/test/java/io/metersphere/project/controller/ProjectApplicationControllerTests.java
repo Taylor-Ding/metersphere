@@ -19,7 +19,7 @@ import io.metersphere.system.domain.*;
 import io.metersphere.system.dto.request.ServiceIntegrationUpdateRequest;
 import io.metersphere.system.mapper.ServiceIntegrationMapper;
 import io.metersphere.system.mapper.TestResourcePoolMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import lombok.Getter;
 import lombok.Setter;
 import org.junit.jupiter.api.*;

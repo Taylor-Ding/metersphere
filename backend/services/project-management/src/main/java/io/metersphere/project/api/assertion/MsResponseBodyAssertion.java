@@ -7,7 +7,7 @@ import io.metersphere.project.api.assertion.body.MsJSONPathAssertion;
 import io.metersphere.project.api.assertion.body.MsRegexAssertion;
 import io.metersphere.project.api.assertion.body.MsXPathAssertion;
 import io.metersphere.sdk.valid.EnumValue;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 
 import java.util.HashMap;

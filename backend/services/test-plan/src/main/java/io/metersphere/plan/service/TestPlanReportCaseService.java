@@ -7,7 +7,7 @@ import io.metersphere.plan.mapper.TestPlanReportApiCaseMapper;
 import io.metersphere.plan.mapper.TestPlanReportApiScenarioMapper;
 import io.metersphere.plan.mapper.TestPlanReportFunctionCaseMapper;
 import io.metersphere.sdk.constants.ResultStatus;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

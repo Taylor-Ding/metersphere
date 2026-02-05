@@ -4,7 +4,7 @@ import io.metersphere.project.domain.ProjectApplicationExample;
 import io.metersphere.project.mapper.ProjectApplicationMapper;
 import io.metersphere.system.schedule.ScheduleService;
 import io.metersphere.system.service.CleanupProjectResourceService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.stereotype.Component;
 
 /**

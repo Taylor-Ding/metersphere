@@ -41,7 +41,7 @@ import io.metersphere.system.domain.ExecTaskItem;
 import io.metersphere.system.service.ApiPluginService;
 import io.metersphere.system.service.BaseTaskHubService;
 import io.metersphere.system.uid.IDGenerator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.MapUtils;
 import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.BooleanUtils;

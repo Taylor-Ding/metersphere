@@ -2,7 +2,7 @@ package io.metersphere.api.dto.request.http.body;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import io.metersphere.api.dto.ApiFile;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import lombok.Data;
 import org.apache.commons.lang3.StringUtils;
 

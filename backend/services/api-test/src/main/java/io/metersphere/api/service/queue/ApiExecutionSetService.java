@@ -1,6 +1,6 @@
 package io.metersphere.api.service.queue;
 
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Service;
 

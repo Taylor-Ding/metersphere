@@ -5,7 +5,7 @@ import io.metersphere.sdk.constants.SessionConstants;
 import io.metersphere.system.base.BaseTest;
 import io.metersphere.sdk.file.FileRequest;
 import io.metersphere.sdk.file.MinioRepository;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.io.IOUtils;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;

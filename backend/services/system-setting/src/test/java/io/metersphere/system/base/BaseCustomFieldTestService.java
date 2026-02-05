@@ -11,7 +11,7 @@ import io.metersphere.system.dto.sdk.request.CustomFieldOptionRequest;
 import io.metersphere.system.resolver.field.AbstractCustomFieldResolver;
 import io.metersphere.system.resolver.field.CustomFieldResolverFactory;
 import io.metersphere.system.service.OrganizationCustomFieldService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.junit.jupiter.api.Assertions;
 import org.springframework.stereotype.Service;

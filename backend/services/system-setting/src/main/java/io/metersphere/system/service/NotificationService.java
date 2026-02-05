@@ -9,7 +9,7 @@ import io.metersphere.system.dto.sdk.request.NotificationRequest;
 import io.metersphere.system.log.dto.NotificationDTO;
 import io.metersphere.system.mapper.BaseNotificationMapper;
 import io.metersphere.system.notice.constants.NotificationConstants;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

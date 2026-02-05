@@ -1,7 +1,7 @@
 package io.metersphere.project.utils;
 
 import io.metersphere.sdk.util.LogUtils;
-import jakarta.servlet.http.HttpServletResponse;
+import javax.servlet.http.HttpServletResponse;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;

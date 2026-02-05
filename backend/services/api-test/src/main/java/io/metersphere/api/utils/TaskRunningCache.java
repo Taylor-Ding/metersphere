@@ -3,7 +3,7 @@ package io.metersphere.api.utils;
 import com.google.common.cache.Cache;
 import com.google.common.cache.CacheBuilder;
 import io.metersphere.sdk.constants.CommonConstants;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.BooleanUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.data.redis.core.StringRedisTemplate;

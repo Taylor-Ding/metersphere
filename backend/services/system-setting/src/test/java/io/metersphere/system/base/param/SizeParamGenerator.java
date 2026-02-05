@@ -1,6 +1,6 @@
 package io.metersphere.system.base.param;
 
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.Size;
 import org.apache.commons.lang3.RandomStringUtils;
 
 import java.lang.annotation.Annotation;

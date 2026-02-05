@@ -17,7 +17,7 @@ import io.metersphere.system.mapper.ExtUserRoleRelationMapper;
 import io.metersphere.system.uid.IDGenerator;
 import io.metersphere.validation.groups.Created;
 import io.metersphere.validation.groups.Updated;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.validation.annotation.Validated;

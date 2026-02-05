@@ -9,7 +9,7 @@ import io.metersphere.system.domain.User;
 import io.metersphere.system.dto.sdk.ApiReportMessageDTO;
 import io.metersphere.system.notice.constants.NoticeConstants;
 import io.metersphere.system.service.CommonNoticeSendService;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.collections.CollectionUtils;
 import org.springframework.stereotype.Service;
 

@@ -9,7 +9,7 @@ import io.metersphere.system.domain.SystemParameter;
 import io.metersphere.system.job.CleanHistoryJob;
 import io.metersphere.system.job.CleanLogJob;
 import io.metersphere.system.mapper.SystemParameterMapper;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.junit.jupiter.api.MethodOrderer;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;

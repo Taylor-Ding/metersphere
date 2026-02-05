@@ -8,7 +8,7 @@ import io.metersphere.functional.mapper.ExtCaseReviewHistoryMapper;
 import io.metersphere.functional.request.FunctionalCaseReviewListRequest;
 import io.metersphere.sdk.constants.UserRoleScope;
 import io.metersphere.sdk.util.Translator;
-import jakarta.annotation.Resource;
+import javax.annotation.Resource;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
